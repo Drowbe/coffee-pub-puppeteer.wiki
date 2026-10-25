@@ -2,13 +2,19 @@
 
 **Audience:** everyone using or changing Puppeteer.
 
-Group scene elements so they move and turn together, gripped by a Blacksmith pin. Puppeteer is part of the Coffee Pub suite and requires Coffee Pub Blacksmith.
+Group the tiles, lights, walls, sounds, drawings, notes and regions of a cart, a ship or a drawbridge, then drag or turn one Blacksmith pin to move and turn all of it. Puppeteer is part of the Coffee Pub suite and requires Coffee Pub Blacksmith.
 
 This page routes. Each section points at the document that answers the question.
 
 ## Using it
 
-[Using Groups](userguide-groups) covers making a group, moving and turning it, and saving it to the library.
+- [Getting started](userguide-getting-started): your first group in five minutes.
+- [Building and moving groups](userguide-groups): parts, turning, the pivot, deleting.
+- [The library](userguide-library): save a group and place copies.
+- [Making a group something that can be attacked](userguide-targets)
+- [Carrying tokens as riders](userguide-riders)
+- [Choosing how a group behaves](userguide-behaviour)
+- [What players see and can do](userguide-player)
 
 ## Scripting it
 
@@ -16,8 +22,10 @@ This page routes. Each section points at the document that answers the question.
 
 ## How it works
 
-[Groups](architecture-groups) explains the model, the stored data, the follower and the smooth movement.
+- [Groups](architecture-groups): the model, the stored data, the follower, riders and behaviour.
+- [How Puppeteer uses Blacksmith](architecture-blacksmith-use)
+- [Foundry behaviour Puppeteer relies on](architecture-foundry-behaviour)
 
 ## What is still broken
 
-[Known issues](known-issues) lists the defects we have not fixed.
+[Known issues](known-issues) lists the limits we know about.
